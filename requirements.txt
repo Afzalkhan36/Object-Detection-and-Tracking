@@ -1,0 +1,6 @@
+opencv-python
+ultralytics
+numpy
+supervision
+lapx
+deep-sort-realtime
